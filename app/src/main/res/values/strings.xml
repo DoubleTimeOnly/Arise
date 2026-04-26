@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arise</string>
+    <string name="alarm_title">Wake Up!</string>
+    <string name="alarm_subtitle">Complete your morning tasks</string>
+    <string name="set_alarm_button">Set Alarm</string>
+    <string name="cancel_alarm_button">Cancel Alarm</string>
+    <string name="dismiss_alarm_button">Dismiss Alarm</string>
+    <string name="next_card_button">Next Card</string>
+</resources>
